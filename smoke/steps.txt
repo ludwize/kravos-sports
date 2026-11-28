@@ -1,6 +1,6 @@
 shot 01-scores
 shot 02-scores-scroll
-tapped UTO
+not found: UTO
 shot 03-yesterday
 tapped Kraj
 shot 10-match
