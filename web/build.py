@@ -47,6 +47,10 @@ def ls_status(eps):
     return {"k": "live", "label": {"HT": "Poluvreme", "OT": "Produžetak", "Pause": "Pauza"}.get(eps, "Pauza" if eps.startswith("Break") else eps)}
 
 
+# Football from Serbia and the region is not in ESPN's feed; snapshot it from LiveScore.
+LS_SOCCER = {"serbia", "croatia", "bosnia", "slovenia", "montenegro", "macedonia"}
+
+
 def ls_basketball(out):
     tz = ZoneInfo("Europe/Belgrade")
     now = datetime.now(tz)
@@ -83,6 +87,37 @@ def ls_basketball(out):
                     "id": e.get("Eid"), "lg": name, "sub": sub, "cc": country, "utc": start.astimezone(timezone.utc).isoformat().replace("+00:00", "Z"),
                     "st": stt, "h": {"name": t1.get("Nm", "?"), "logo": img(t1)}, "a": {"name": t2.get("Nm", "?"), "logo": img(t2)},
                     "hs": num(e.get("Tr1")) if shown else None, "as": num(e.get("Tr2")) if shown else None, "hp": q(1), "ap": q(2),
+                })
+    for delta in (-1, 0, 1):
+        d = (now + timedelta(days=delta)).strftime("%Y%m%d")
+        j = get(f"{LS}/date/soccer/{d}/{off}?countryCode=RS&locale=en&MD=1")
+        if not j:
+            failed.append("soccer-" + d)
+            continue
+        for st in j.get("Stages", []):
+            if (st.get("Ccd") or "") not in LS_SOCCER:
+                continue
+            name = st.get("CompN") or st.get("Snm") or st.get("Cnm") or "?"
+            if (st.get("Ccd") == "serbia") and name.lower().startswith("super liga"):
+                name = "Superliga Srbije" + name[len("super liga"):]
+            cc = {"serbia": "SRB", "croatia": "CRO", "bosnia": "BIH", "slovenia": "SVN", "montenegro": "MNE", "macedonia": "MKD"}[st["Ccd"]]
+            for e in st.get("Events", []):
+                eps = e.get("Eps") or "NS"
+                stt = ls_status(eps)
+                if stt["k"] == "live" and eps not in ("HT",):
+                    stt["label"] = eps
+                try:
+                    start = datetime.strptime(str(e.get("Esd")), "%Y%m%d%H%M%S").replace(tzinfo=timezone(timedelta(hours=off)))
+                except ValueError:
+                    continue
+                t1, t2 = (e.get("T1") or [{}])[0], (e.get("T2") or [{}])[0]
+                shown = stt["k"] != "ns"
+                img = lambda t: f"https://lsm-static-prod.livescore.com/medium/{t['Img']}" if t.get("Img") else None
+                events.append({
+                    "id": e.get("Eid"), "sp": "football", "lg": name, "sub": "" if st.get("Snm") in (None, st.get("CompN"), st.get("Snm") if not st.get("CompN") else None) else st.get("Snm"), "cc": cc,
+                    "utc": start.astimezone(timezone.utc).isoformat().replace("+00:00", "Z"), "st": stt,
+                    "h": {"name": t1.get("Nm", "?"), "logo": img(t1)}, "a": {"name": t2.get("Nm", "?"), "logo": img(t2)},
+                    "hs": num(e.get("Tr1")) if shown else None, "as": num(e.get("Tr2")) if shown else None, "hp": [], "ap": [],
                 })
     uniq = {ev["id"]: ev for ev in events}
     json.dump({"built": int(time.time()), "events": list(uniq.values()), "failed": failed},

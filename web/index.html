@@ -125,7 +125,7 @@ details.pp summary .r{font-size:12px;padding:1px 5px;border-radius:5px;color:#ff
     <div class="dates" id="dates"></div>
   </header>
   <main id="main"></main>
-  <div class="note">Podaci: FotMob, ESPN, EuroLeague. Samo za lične potrebe.</div>
+  <div class="note">Podaci: ESPN, LiveScore, EuroLeague. Samo za lične potrebe.</div>
 </div>
 <script>
 "use strict";
@@ -318,21 +318,139 @@ async function elDay(date) {
 }
 
 /* ---------- data: LiveScore snapshot (ABA and other basketball) ---------- */
-async function lsDay(date) {
+async function lsDay(date, sport = "basketball") {
   const j = await getJSON("ls.json?" + Math.floor(Date.now() / 60000), 50);
   const age = Math.max(0, Math.round((Date.now() / 1000 - j.built) / 60));
-  return j.events.filter(g => sameDay(new Date(g.utc), date)).map(g => ({
-    key: "ls:" + g.id, href: "#/m/ls/" + g.id, sport: "basketball", start: Date.parse(g.utc), st: g.st,
+  return j.events.filter(g => (g.sp || "basketball") === sport && sameDay(new Date(g.utc), date)).map(g => ({
+    key: "ls:" + g.id, href: "#/m/ls/" + g.id, sport, start: Date.parse(g.utc), st: g.st,
     league: { key: "ls:" + g.lg + g.sub, name: g.lg + (g.sub ? " · " + g.sub : ""), country: g.cc, logo: null, snap: age },
     home: g.h, away: g.a, hs: g.hs, as: g.as, sets: g.hp && g.hp.length ? [g.hp, g.ap] : null,
   }));
 }
 
+/* ---------- data: football (ESPN; FotMob locked its API in Dec 2026) ---------- */
+const ES_COUNTRY = { english: "ENG", spanish: "ESP", italian: "ITA", german: "GER", french: "FRA", uefa: "EUR", fifa: "INT", serbian: "SRB" };
+function esLeague(ev) {
+  const slug = (ev.season && ev.season.slug) || "";
+  const words = slug.replace(/^\d{4}(-\d{2})?-/, "").split("-").filter(Boolean);
+  const name = words.map(w => /^(uefa|fifa|mls|usl|afc|caf|efl|fa|dfb|knvb|a|b)$/.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)).join(" ") || "Fudbal";
+  const lid = ((ev.uid || "").match(/l:(\d+)/) || [])[1];
+  return { key: "es:" + (lid || name), name: name.replace(/^LALIGA$/i, "LaLiga"), country: ES_COUNTRY[words[0]] || (words.includes("uefa") ? "EUR" : null),
+    logo: lid ? `https://a.espncdn.com/i/leaguelogos/soccer/500/${lid}.png` : null };
+}
+function esStatus(s) {
+  const t = s && s.type; if (!t) return { k: "ns" };
+  if (t.state === "post") return /CANCEL|POSTPONED|ABANDON/.test(t.name || "") ? { k: "x", label: t.description } : { k: "ft", label: /PEN/.test(t.name || "") ? "Pen." : /AET|EXTRA/.test(t.name || "") ? "Prod." : "Kraj" };
+  if (t.state === "in") return { k: "live", label: /HALF/.test(t.name || "") && /TIME/.test(t.name || "") && !/FULL/.test(t.name || "") ? "Poluvreme" : (s.displayClock || "Uživo") };
+  return { k: "ns" };
+}
+function esEvent(ev) {
+  const c = (ev.competitions || [])[0]; if (!c) return null;
+  const cs = c.competitors || [];
+  const h = cs.find(x => x.homeAway === "home") || cs[0], a = cs.find(x => x.homeAway === "away") || cs[1];
+  if (!h || !a) return null;
+  const st = esStatus(c.status || ev.status), ns = st.k === "ns";
+  const sc = x => { const v = typeof x.score === "object" ? x.score && x.score.value : x.score; return ns || v === undefined || v === null || v === "" ? null : Number(v); };
+  const t = x => ({ name: x.team.displayName, logo: x.team.logo || (x.team.logos && x.team.logos[0] && x.team.logos[0].href), id: x.team.id });
+  return { key: "es:" + ev.id, href: "#/m/es/" + ev.id, sport: "football", league: esLeague(ev), st, start: Date.parse(ev.date || c.date),
+    home: t(h), away: t(a), hs: sc(h), as: sc(a), win: h.winner ? 1 : a.winner ? 2 : 0 };
+}
+async function esDay(date) {
+  const today = sameDay(date, new Date());
+  const j = await getJSON(`${ESPN_BASE}/soccer/all/scoreboard?dates=${ymd(date)}`, today ? 10 : 300);
+  return (j.events || []).map(esEvent).filter(Boolean);
+}
+async function footballDay(date) {
+  const r = await Promise.allSettled([esDay(date), lsDay(date, "football")]);
+  const ok = r.filter(x => x.status === "fulfilled");
+  if (!ok.length) throw r[0].reason;
+  return ok.flatMap(x => x.value);
+}
+
+const ES_KEY = { "goal": "⚽", "goal---header": "⚽", "goal---volley": "⚽", "goal---free-kick": "⚽", "penalty---scored": "⚽", "own-goal": "⚽", "yellow-card": "🟨", "red-card": "🟥", "yellow-red-card": "🟨🟥", "substitution": "🔁", "penalty---missed": "✖", "penalty---saved": "✖" };
+async function showEsMatch(id, tab) {
+  const m = $("#main");
+  if (m.dataset.shown !== location.hash) m.innerHTML = back() + `<div class="empty spin">Učitavam…</div>`;
+  m.dataset.shown = location.hash;
+  let j;
+  try { j = await getJSON(`${ESPN_BASE}/soccer/all/summary?event=${id}`, 8); }
+  catch (err) { m.innerHTML = back() + `<div class="err">Utakmica nije dostupna (${esc(err.message)})</div>`; return; }
+  if (!location.hash.startsWith("#/m/es/" + id)) return;
+  const hc = ((j.header || {}).competitions || [])[0];
+  if (!hc) { m.innerHTML = back() + `<div class="err">Utakmica nije dostupna</div>`; return; }
+  const ev = esEvent({ id, date: hc.date, uid: "", season: {}, competitions: [hc] });
+  ev.league = { name: ((j.header || {}).league || {}).name || "" };
+  const homeId = ev.home.id;
+  const cur = tab || "ov";
+  let body = "";
+  if (cur === "ov") {
+    const rows = (j.keyEvents || []).map(k => {
+      const ty = (k.type && k.type.type) || "";
+      const t = (k.clock && k.clock.displayValue) || "";
+      if (ty === "halftime") return `<div class="inc per">Poluvreme</div>`;
+      if (ty === "end-regular-time" || ty === "end-extra-time") return `<div class="inc per">${ty === "end-extra-time" ? "Kraj produžetaka" : "Kraj"}</div>`;
+      const icon = ES_KEY[ty]; if (!icon) return "";
+      const ps = (k.participants || []).map(p => p.athlete && p.athlete.displayName).filter(Boolean);
+      const side = k.team && String(k.team.id) === String(homeId) ? "l" : "r";
+      let main = ps[0] || "", sub = "";
+      if (ty === "substitution") sub = ps[1] ? "izlazi: " + ps[1] : "";
+      else if (k.scoringPlay || ty.startsWith("goal") || ty === "own-goal" || ty === "penalty---scored") {
+        const sc = /Goal!.*?(\d+),.*?(\d+)\./.exec(k.text || "") || [];
+        sub = [ty === "own-goal" ? "autogol" : ty === "penalty---scored" ? "penal" : "", ps[1] ? "asist: " + ps[1] : "", sc[1] ? sc[1] + " : " + sc[2] : ""].filter(Boolean).join(" · ");
+      } else if (ty.startsWith("penalty")) sub = "promašen penal";
+      const cell = `${icon} ${esc(main)}${sub ? `<small>${esc(sub)}</small>` : ""}`;
+      return `<div class="inc"><div class="l">${side === "l" ? cell : ""}</div><div class="m">${esc(t)}</div><div>${side === "r" ? cell : ""}</div></div>`;
+    }).join("");
+    const gi = j.gameInfo || {};
+    const lines = [gi.venue && gi.venue.fullName ? "Stadion: " + gi.venue.fullName : "", gi.attendance ? "Gledalaca: " + gi.attendance : "", (gi.officials || [])[0] ? "Sudija: " + gi.officials[0].displayName : ""].filter(Boolean);
+    body = `<div class="panel">${rows || `<div class="note">${ev.st.k === "ns" ? "Utakmica još nije počela." : "Još nema događaja."}</div>`}</div>` + (lines.length ? `<div class="panel"><div class="note" style="text-align:left">${lines.map(esc).join("<br>")}</div></div>` : "");
+  } else if (cur === "st") {
+    const teams = ((j.boxscore || {}).teams) || [];
+    const A = teams.find(t => String(t.team.id) === String(homeId)) || teams[0], B = teams.find(t => t !== A);
+    const SR = { possessionPct: "Posed lopte (%)", totalShots: "Ukupno šuteva", shotsOnTarget: "Šutevi u okvir", blockedShots: "Blokirani šutevi", wonCorners: "Korneri", foulsCommitted: "Prekršaji", offsides: "Ofsajdi", yellowCards: "Žuti kartoni", redCards: "Crveni kartoni", saves: "Odbrane", accuratePasses: "Tačna dodavanja", totalPasses: "Dodavanja", passPct: "Tačnost dodavanja", accurateCrosses: "Tačni centaršutevi", totalCrosses: "Centaršutevi", totalLongBalls: "Duge lopte", effectiveTackles: "Uspešna uklizavanja", totalTackles: "Uklizavanja", interceptions: "Presečene lopte", effectiveClearance: "Uspešna izbijanja", totalClearance: "Izbijanja" };
+    const pct = (n, v) => /Pct$/.test(n) && Number(v) <= 1 ? Math.round(Number(v) * 100) + "%" : v;
+    const bm = new Map(((B && B.statistics) || []).map(x => [x.name, x.displayValue]));
+    const items = ((A && A.statistics) || []).filter(x => SR[x.name] && bm.has(x.name)).map(x => ({ name: SR[x.name], h: pct(x.name, x.displayValue), a: pct(x.name, bm.get(x.name)) }));
+    const order = Object.keys(SR);
+    items.sort((x, y) => order.indexOf(Object.keys(SR).find(k => SR[k] === x.name)) - order.indexOf(Object.keys(SR).find(k => SR[k] === y.name)));
+    body = items.length ? `<div class="panel">${statsHtml([{ title: "Statistika", items }])}</div>` : `<div class="panel"><div class="note">Statistika još nije dostupna.</div></div>`;
+  } else if (cur === "lu") {
+    const ro = j.rosters || [];
+    const side = r => {
+      if (!r) return `<div class="note">Nema podataka</div>`;
+      const row = p => `<div class="pl"><em>${esc(p.jersey || "")}</em><span>${esc(p.athlete && p.athlete.displayName)}${p.subbedOut ? " ↓" : ""}${p.subbedIn ? " ↑" : ""}</span></div>`;
+      const st = (r.roster || []).filter(p => p.starter), su = (r.roster || []).filter(p => !p.starter);
+      return `<h4>${esc(r.formation || "")}</h4>${st.map(row).join("")}${su.length ? `<h4>Klupa</h4>${su.map(row).join("")}` : ""}`;
+    };
+    const H = ro.find(r => r.homeAway === "home"), Aw = ro.find(r => r.homeAway === "away");
+    body = H || Aw ? `<div class="panel"><div class="lu"><div>${side(H)}</div><div>${side(Aw)}</div></div></div>` : `<div class="panel"><div class="note">Postave još nisu objavljene.</div></div>`;
+  } else {
+    const groups = ((j.standings || {}).groups) || [];
+    body = groups.map(g => {
+      const rows = ((g.standings || {}).entries) || [];
+      if (!rows.length) return "";
+      const v = (e, k) => { const s = (e.stats || []).find(x => (x.abbreviation || x.shortDisplayName) === k); return s ? s.displayValue : ""; };
+      const mark = e => String(e.id) === String(homeId) || String(e.id) === String(ev.away.id);
+      return `<div class="panel">${g.header ? `<h4 style="margin:10px 0 0;color:var(--dim);font-size:12px">${esc(g.header.replace(/ Standings$/, ""))}</h4>` : ""}
+        <table><tr><th>#</th><th>Tim</th><th>U</th><th>P</th><th>N</th><th>I</th><th>GR</th><th>Bod</th></tr>
+        ${rows.map((e, i) => `<tr${mark(e) ? ' style="background:var(--card2)"' : ""}><td>${i + 1}</td><td>${esc(e.team)}</td><td>${v(e, "GP")}</td><td>${v(e, "W")}</td><td>${v(e, "D")}</td><td>${v(e, "L")}</td><td>${esc(v(e, "GD"))}</td><td><b>${v(e, "P")}</b></td></tr>`).join("")}</table></div>`;
+    }).join("") || `<div class="panel"><div class="note">Tabela nije dostupna za ovo takmičenje.</div></div>`;
+  }
+  const tabs = [["ov", "Pregled"], ["st", "Statistika"], ["lu", "Postave"], ["tb", "Tabela"]];
+  m.innerHTML = back() + hdr(ev) + `<div class="tabs">${tabs.map(([k, l]) => `<a class="chip ${k === cur ? "on" : ""}" href="#/m/es/${id}/${k}">${l}</a>`).join("")}</div>` + body;
+  detailTimer(() => showEsMatch(id, cur), ev.st.k === "live" ? 10 : 0);
+}
+
 /* ---------- list view ---------- */
 const FM_ORDER = ["fm:42", "fm:73", "fm:10216", "fm:77", "fm:50", "fm:9806", "el:E", "el:U", "fm:182", "fm:9497", "fm:47", "fm:87", "fm:55", "fm:54", "fm:53"];
+// ESPN football leagues by name (FotMob is gone): top cups first, then the Big 5
+const ES_ORDER = [/^UEFA Champions League/, /^UEFA Europa League/, /^UEFA Conference League/, /^FIFA World Cup/, /^UEFA European Championship/, /^UEFA Nations League/];
+const ES_BIG = [/^English Premier League/, /^Spanish LaLiga$/i, /^Italian Serie A/, /^German Bundesliga/, /^French Ligue 1/];
 const BIG = new Set(["ENG", "ESP", "ITA", "GER", "FRA"]);
 function tier(l) {
   const i = FM_ORDER.indexOf(l.key); if (i >= 0) return [i < 8 ? 0 : 1, i];
+  const oi = ES_ORDER.findIndex(r => r.test(l.name)); if (oi >= 0) return [0, oi];
+  const bi = ES_BIG.findIndex(r => r.test(l.name)); if (bi >= 0) return [1, 30 + bi];
   if (l.country === "SRB") return [1, 20];
   if (l.country === "ABA") return [1, 10];
   if (l.country === "INT" || l.country === "EUR") return [2, 0];
@@ -343,7 +461,7 @@ function tier(l) {
 
 async function loadEvents() {
   const sp = state.sport, d = new Date(state.date);
-  if (sp === "football") return fmDay(d);
+  if (sp === "football") return footballDay(d);
   if (sp === "basketball") {
     const r = await Promise.allSettled([elDay(d), espnDay("basketball", d), lsDay(d)]);
     const ok = r.filter(x => x.status === "fulfilled");
@@ -754,6 +872,7 @@ function route() {
   const h = location.hash || "#/";
   let r;
   if ((r = /^#\/m\/fm\/(\d+)(?:\/(\w+))?$/.exec(h))) showFmMatch(r[1], r[2]);
+  else if ((r = /^#\/m\/es\/(\d+)(?:\/(\w+))?$/.exec(h))) showEsMatch(r[1], r[2]);
   else if ((r = /^#\/m\/espn\/([\w-]+\/[\w.-]+)\/(\d+)(?:\/(st|pl))?$/.exec(h))) showEspnMatch(r[1], r[2], r[3]);
   else if ((r = /^#\/m\/el\/(\w+)\/(\d+)(?:\/(st|pl))?$/.exec(h))) showElMatch(r[1], r[2], r[3]);
   else if ((r = /^#\/m\/ls\/(\d+)$/.exec(h))) showLsMatch(r[1]);
