@@ -27,7 +27,7 @@ object Ranking {
         t ?: return 9
         if (t.key != null && t.key in favLeagues) return 0
         val c = t.country?.uppercase()
-        val n = t.name.lowercase()
+        val n = (t.name + " " + (t.categoryName ?: "")).lowercase()
         val youth = n.contains("u19") || n.contains("u21") || n.contains("u17") || n.contains("u20") || n.contains("youth") || n.contains("women") || n.contains("femen") || n.contains("kvinner") || n.contains("w ")
         return when {
             youth -> 7
