@@ -1,27 +1,5 @@
-200 champions-league/league-stage: [('Champions League', 'League Stage', 144, True)]
-200 europa-league/league-stage: [('Europa League', 'League Stage', 144, True)]
-200 conference-league/league-stage: [('Conference League', 'League Stage', 108, True)]
-410 europa-conference-league/league-stage
-200 serbia/super-liga: [('Super Liga', 'Super Liga', 182, True)]
-200 serbia/prva-liga: [(None, 'Prva Liga', 240, True)]
-200 serbia/serbian-cup: [(None, 'Serbian Cup', 7, False)]
-200 england/premier-league: [('Premier League', 'Premier League', 380, True)]
-200 spain/laliga: [('LaLiga', 'LaLiga', 380, True)]
-200 italy/serie-a: [('Serie A', 'Serie A', 380, True)]
-200 germany/bundesliga: [('Bundesliga', 'Bundesliga', 306, True)]
-200 france/ligue-1: [('Ligue 1', 'Ligue 1', 306, True)]
-200 croatia/1st-league: [(None, 'HNL', 180, True)]
-200 bosnia/premier-league: [(None, 'Premier League', 180, True)]
-200 slovenia/prva-liga: [('Prva Liga', 'Prva Liga', 180, True)]
-200 holland/eredivisie: [('Eredivisie', 'Eredivisie', 306, True)]
-410 portugal/liga-portugal
-200 portugal/primeira-liga: [('Primeira Liga', 'Primeira Liga', 306, True)]
-200 turkey/super-lig: [('Süper Lig', 'Süper Lig', 306, True)]
-200 greece/super-league: [('Super League', 'Super League', 182, True)]
-200 scotland/scotland-premiership: [('Premiership', 'Premiership', 198, True)]
-200 england/championship: [('Championship', 'Championship', 552, True)]
-200 live/soccer/1: [('spain', 'copa-del-rey-round-2-2024-2025'), ('holland', 'knvb-beker-round-2'), ('saudi-arabia', 'saudi-professional-league'), ('sweden', 'allsvenskan-qualification'), ('croatia', '1st-league'), ('albania', 'kategoria-superiore'), ('cyprus', '1-division'), ('egypt', 'league-cup-group-a')]
-200 category/soccer/europa-league/1: [('europa-league', 'league-stage'), ('europa-league', 'qualification'), ('europa-league', 'final'), ('europa-league', 'semi-finals'), ('europa-league', 'quarter-finals'), ('europa-league', 'round-of-16'), ('europa-league', 'knockout-round-play-offs'), ('europa-league', 'league-stage-2025-2026')]
-200 category/soccer/conference-league/1: [('conference-league', 'league-stage'), ('conference-league', 'qualification'), ('conference-league', 'final'), ('conference-league', 'semi-finals'), ('conference-league', 'quarter-finals'), ('conference-league', 'round-of-16'), ('conference-league', 'knockout-round-play-offs')]
-200 category/soccer/portugal/1: [('portugal', 'primeira-liga'), ('portugal', 'primeira-liga-qualification'), ('portugal', 'league-cup-quarter-finals'), ('portugal', 'super-cup'), ('portugal', 'league-cup-round-3-group-d-2023-2024'), ('portugal', 'portugal-cup-round-5'), ('portugal', 'portugal-cup-round-4'), ('portugal', 'portugal-cup-round-3')]
-200 category/soccer/holland/1: [('holland', 'eredivisie'), ('holland', 'knvb-beker-round-2'), ('holland', 'knvb-beker-round-1'), ('holland', 'super-cup'), ('holland', 'eerste-divisie-2023-2024'), ('holland', 'eerste-divisie'), ('holland', 'tweede-divisie'), ('holland', 'tweede-divisie-qualification')]
+200 acao=* len=408787 keys=['boxscore', 'format', 'gameInfo', 'lastFiveGames', 'leaders', 'broadcasts', 'pickcenter', 'odds', 'hasOdds', 'rosters', 'news', 'header', 'article', 'videos', 'seasonseries', 'keyEvents', 'commentary', 'wallclockAvailable', 'meta', 'standings'] league=English Premier League slug=eng.1
+  https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401879222
+404 https://site.api.espn.com/apis/site/v2/sports/soccer/summary?event=401879222
+200 acao=* len=408787 keys=['boxscore', 'format', 'gameInfo', 'lastFiveGames', 'leaders', 'broadcasts', 'pickcenter', 'odds', 'hasOdds', 'rosters', 'news', 'header', 'article', 'videos', 'seasonseries', 'keyEvents', 'commentary', 'wallclockAvailable', 'meta', 'standings'] league=English Premier League slug=eng.1
+  https://site.web.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=401879222
