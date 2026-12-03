@@ -18,7 +18,7 @@ class Repo(context: Context) {
     suspend fun day(sport: Sport, date: LocalDate): List<Event> = coroutineScope {
         val today = date == LocalDate.now()
         when (sport) {
-            Sport.FOOTBALL -> fm.day(date, today)
+            Sport.FOOTBALL -> ls.day(sport, date, today)
             Sport.BASKETBALL -> {
                 val a = async { runCatching { el.day(date, today) }.getOrDefault(emptyList()) }
                 val b = async { ls.day(sport, date, today) }
@@ -31,7 +31,7 @@ class Repo(context: Context) {
 
     suspend fun live(sport: Sport): List<Event> = coroutineScope {
         when (sport) {
-            Sport.FOOTBALL -> fm.day(LocalDate.now(), true).filter { it.status.live }
+            Sport.FOOTBALL -> ls.live(sport)
             Sport.BASKETBALL -> {
                 val a = async { runCatching { el.day(LocalDate.now(), true) }.getOrDefault(emptyList()).filter { it.status.live } }
                 val b = async { ls.live(sport) }
@@ -61,6 +61,7 @@ class Repo(context: Context) {
         return when (p[0]) {
             Src.FM -> fm.league(p[1], season)
             Src.EL -> el.league(p[1])
+            Src.LS -> if (p.getOrNull(1) == "lg" && p.size >= 5) ls.league(p[3], p[4]) else error("Ova liga nema stranicu")
             else -> error("Ova liga nema stranicu")
         }
     }
@@ -68,8 +69,9 @@ class Repo(context: Context) {
     suspend fun team(key: String): TeamPage {
         val p = key.split(':')
         return when (p[0]) {
-            Src.FM -> fm.team(p[1])
             Src.EL -> el.team(p[1])
+            Src.LS -> ls.team(p[1])
+            Src.FM -> error("Ovaj tim je sačuvan iz starog izvora (FotMob). Ukloni ga iz omiljenih i dodaj ponovo preko pretrage.")
             else -> error("Ovaj tim nema stranicu")
         }
     }
@@ -89,7 +91,7 @@ class Repo(context: Context) {
                 el.clubs().filter { it.name.lowercase().contains(n) || it.shortName.lowercase().contains(n) }.map { SearchHit.TeamHit(it) }
             }.getOrDefault(emptyList())
         }
-        val f = async { runCatching { fm.search(q) }.getOrDefault(emptyList()) }
+        val f = async { runCatching { ls.searchTeams(q) }.getOrDefault(emptyList()) }
         val c = clubs.await()
         val leagues = Euroleague.COMPS.filter { it.second.lowercase().contains(q.lowercase()) || (it.first == "E" && "euroleague".contains(q.lowercase())) }
             .map { SearchHit.LeagueHit("${Src.EL}:${it.first}", it.second, "Evropa", "basketball", null) }
@@ -97,7 +99,7 @@ class Repo(context: Context) {
     }
 
     suspend fun catalog(sport: Sport): List<LeagueGroup> = when (sport) {
-        Sport.FOOTBALL -> fm.catalog()
+        Sport.FOOTBALL -> ls.catalog
         Sport.BASKETBALL -> listOf(LeagueGroup("Evropa", Euroleague.COMPS.map { LeagueRef("${Src.EL}:${it.first}", it.second, "Evropa", null) }))
         else -> emptyList()
     }

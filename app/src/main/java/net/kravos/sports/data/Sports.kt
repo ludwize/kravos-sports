@@ -19,7 +19,7 @@ enum class Sport(
     val lsSlug: String = slug,
     val espnPath: String? = null,
 ) {
-    FOOTBALL("football", "Fudbal", Icons.Filled.SportsSoccer),
+    FOOTBALL("football", "Fudbal", Icons.Filled.SportsSoccer, lsSlug = "soccer"),
     BASKETBALL("basketball", "Košarka", Icons.Filled.SportsBasketball),
     TENNIS("tennis", "Tenis", Icons.Filled.SportsTennis),
     ICE_HOCKEY("ice-hockey", "Hokej", Icons.Filled.SportsHockey, lsSlug = "hockey"),

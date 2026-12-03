@@ -16,6 +16,10 @@ object Ranking {
         "fm:42", "fm:73", "fm:10216", "fm:77", "fm:50", "fm:9806", "el:E", "el:U",   // UCL, UEL, UECL, WC, EURO, UNL, EL, EC
         "fm:182", "fm:9497",                                                        // SuperLiga, Kup Srbije
         "fm:47", "fm:87", "fm:55", "fm:54", "fm:53",                                // PL, LaLiga, Serie A, Bundesliga, Ligue 1
+        // LiveScore football (FotMob closed its API in Dec 2026)
+        "ls:lg:soccer:champions-league:league-stage", "ls:lg:soccer:europa-league:league-stage", "ls:lg:soccer:conference-league:league-stage",
+        "ls:lg:soccer:serbia:super-liga", "ls:lg:soccer:serbia:serbian-cup",
+        "ls:lg:soccer:england:premier-league", "ls:lg:soccer:spain:laliga", "ls:lg:soccer:italy:serie-a", "ls:lg:soccer:germany:bundesliga", "ls:lg:soccer:france:ligue-1",
     )
     fun order(t: Tournament?): Int = t?.key?.let { k -> ORDER.indexOf(k).takeIf { it >= 0 } } ?: 99
 

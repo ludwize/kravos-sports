@@ -1,40 +1,26 @@
 #!/usr/bin/env python3
-"""LiveScore team / search endpoints (football favourites and search after FotMob)."""
+"""Check LiveScore football stage codes used by the app catalog."""
 import os, sys, urllib.request, urllib.error, json
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 log = open(os.path.join(OUT, "index.txt"), "w")
 MOB = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Mobile Safari/537.36"
-def get(u, name=None):
+L = "https://prod-cdn-public-api.livescore.com/v1/api/app"
+codes = ["champions-league/league-stage", "europa-league/league-stage", "conference-league/league-stage", "europa-conference-league/league-stage",
+         "serbia/super-liga", "serbia/prva-liga", "serbia/serbian-cup", "england/premier-league", "spain/laliga", "italy/serie-a", "germany/bundesliga", "france/ligue-1",
+         "croatia/1st-league", "bosnia/premier-league", "slovenia/prva-liga", "holland/eredivisie", "portugal/liga-portugal", "portugal/primeira-liga",
+         "turkey/super-lig", "greece/super-league", "scotland/scotland-premiership", "england/championship"]
+for c in codes:
+    u = f"{L}/stage/soccer/{c}/1?locale=en&MD=1"
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": MOB, "Accept": "application/json, */*"}), timeout=25) as r:
-            b = r.read(); code = r.status
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": MOB}), timeout=25) as r:
+            j = json.loads(r.read()); st = j.get("Stages", [])
+            log.write(f"200 {c}: {[(s.get('CompN'), s.get('Snm'), len(s.get('Events', [])), 'LeagueTable' in s) for s in st][:3]}\n")
     except urllib.error.HTTPError as e:
-        b = e.read(); code = e.code
-    except Exception as e:
-        b = str(e).encode(); code = "ERR"
-    try: j = json.loads(b); ks = list(j.keys())[:16] if isinstance(j, dict) else f"list[{len(j)}]"
-    except Exception: j = None; ks = repr(b[:100])
-    log.write(f"{code} len={len(b)} {name or ''} keys={ks}\n   {u}\n")
-    if name and j is not None: json.dump(j, open(os.path.join(OUT, name + ".json"), "w"))
-    return j
-T = "2773"  # Arsenal (LiveScore Tid)
-for i, u in enumerate([
-    f"https://prod-cdn-team-api.livescore.com/v1/api/app/team/{T}/details?locale=en&MD=1",
-    f"https://prod-cdn-team-api.livescore.com/v1/api/app/team/{T}/fixtures?locale=en&MD=1",
-    f"https://prod-cdn-team-api.livescore.com/v1/api/app/team/{T}/results?locale=en&MD=1",
-    f"https://prod-cdn-public-api.livescore.com/v1/api/app/team/{T}/details?locale=en&MD=1",
-    f"https://prod-cdn-public-api.livescore.com/v1/api/app/team/{T}/1?locale=en&MD=1",
-    f"https://prod-cdn-team-api.livescore.com/v1/api/app/team/{T}/1?locale=en&MD=1",
-    "https://prod-cdn-search-api.livescore.com/api/v2/search/soccer/arsenal?MD=1",
-    "https://prod-cdn-search-api.livescore.com/api/v1/search/soccer/arsenal?MD=1",
-    "https://search-api.livescore.com/api/v2/search/soccer/arsenal?MD=1",
-    "https://prod-cdn-public-api.livescore.com/v1/api/app/search/soccer/arsenal?locale=en&MD=1",
-    "https://prod-cdn-search-api.livescore.com/api/v2/search/soccer/partizan?MD=1",
-    "https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/serbia/super-liga/1?locale=en&MD=1",
-    "https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/serbia/superliga/1?locale=en&MD=1",
-    "https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/champions-league/league-stage/1?locale=en&MD=1",
-    "https://prod-cdn-public-api.livescore.com/v1/api/app/categories/soccer/1?locale=en&MD=1",
-    "https://prod-cdn-public-api.livescore.com/v1/api/app/category/soccer/serbia/1?locale=en&MD=1",
-]):
-    get(u, f"t{i}")
+        log.write(f"{e.code} {c}\n")
+for kind in ("live/soccer/1", "category/soccer/europa-league/1", "category/soccer/conference-league/1", "category/soccer/portugal/1", "category/soccer/holland/1"):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"{L}/{kind}?locale=en&MD=1&countryCode=RS", headers={"User-Agent": MOB}), timeout=25) as r:
+            j = json.loads(r.read()); log.write(f"200 {kind}: {[(s.get('Ccd'), s.get('Scd')) for s in j.get('Stages', [])][:8]}\n")
+    except urllib.error.HTTPError as e:
+        log.write(f"{e.code} {kind}\n")
 log.close(); print(open(os.path.join(OUT, "index.txt")).read())

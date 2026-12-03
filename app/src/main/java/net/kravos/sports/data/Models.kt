@@ -23,7 +23,7 @@ fun JSONArray.strings(): List<String> = (0 until length()).mapNotNull { optStrin
 object Src {
     const val FM = "fm"       // FotMob (football)
     const val EL = "el"       // EuroLeague / EuroCup official API
-    const val LS = "ls"       // LiveScore (basketball, tennis, hockey, cricket)
+    const val LS = "ls"       // LiveScore (football, basketball, tennis, hockey, cricket)
     const val ESPN = "espn"   // ESPN (NBA, NFL, MLB, F1, UFC)
 }
 
@@ -40,7 +40,7 @@ data class Team(
 ) {
     val src get() = key.substringBefore(':')
     /** Only some sources have team pages. */
-    val hasPage get() = src == Src.FM || src == Src.EL
+    val hasPage get() = src == Src.FM || src == Src.EL || (src == Src.LS && sport == "football")
 }
 
 data class Tournament(

@@ -11,6 +11,13 @@ data class FavLeague(val key: String, val name: String, val sport: String, val l
 
 enum class ThemeMode { SYSTEM, DARK, LIGHT }
 
+private val FM_TO_LS = mapOf(
+        "fm:42" to "ls:lg:soccer:champions-league:league-stage", "fm:73" to "ls:lg:soccer:europa-league:league-stage",
+        "fm:10216" to "ls:lg:soccer:conference-league:league-stage", "fm:182" to "ls:lg:soccer:serbia:super-liga",
+        "fm:47" to "ls:lg:soccer:england:premier-league", "fm:87" to "ls:lg:soccer:spain:laliga", "fm:55" to "ls:lg:soccer:italy:serie-a",
+        "fm:54" to "ls:lg:soccer:germany:bundesliga", "fm:53" to "ls:lg:soccer:france:ligue-1",
+)
+
 class Prefs(context: Context) {
     private val sp = context.getSharedPreferences("prefs", Context.MODE_PRIVATE)
 
@@ -76,9 +83,12 @@ class Prefs(context: Context) {
     private fun loadLeagues(): List<FavLeague> = runCatching {
         val a = JSONArray(sp.getString("favLeagues2", "[]"))
         (0 until a.length()).map { a.getJSONObject(it) }.map {
-            FavLeague(it.getString("key"), it.getString("name"), it.optString("sport", "football"), it.optString("logo").ifEmpty { null })
-        }
+            val k = it.getString("key")
+            // FotMob closed its API (Dec 2026): carry known football leagues over to LiveScore keys
+            FavLeague(FM_TO_LS[k] ?: k, it.getString("name"), it.optString("sport", "football"), it.optString("logo").ifEmpty { null })
+        }.distinctBy { it.key }
     }.getOrDefault(emptyList())
+
 
     private fun saveLeagues() {
         val a = JSONArray()
