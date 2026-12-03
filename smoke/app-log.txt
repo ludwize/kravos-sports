@@ -1,207 +1,207 @@
-121:12-03 18:51:32.203   523   598 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.sports (target sdk:35) -> false
-127:12-03 18:51:32.272   841   877 V WindowManagerShell: Transition requested: android.os.BinderProxy@a0d6c4c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} topActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} numActivities=1 lastActiveTime=42814 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d7e7495} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{69b39aa net.kravos.sports.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-157:12-03 18:51:32.325   523   598 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
-169:12-03 18:51:32.368   523  2601 D CoreBackPreview: Window{73a7308 u0 Splash Screen net.kravos.sports}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f4ae38, mPriority=0, mIsAnimationCallback=false}
-254:12-03 18:51:32.553   523   812 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='net.kravos.sports, mAppProcessToken='null'}
-280:12-03 18:51:32.589   523   542 V WindowManager: Sent Transition #6 createdAt=12-03 18:51:32.132 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} topActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} numActivities=1 lastActiveTime=42814 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{65820f6 Task{98150eb #8 type=standard A=10192:net.kravos.sports}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{1d52cf7 net.kravos.sports.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-282:12-03 18:51:32.589   523   542 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{65820f6 Task{98150eb #8 type=standard A=10192:net.kravos.sports}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x7dcb7b8 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{9819764 Task{42f6f72 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb3fdd28 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-312:12-03 18:51:32.658   523   555 I ActivityManager: Start proc 2689:net.kravos.sports/u0a192 for next-top-activity {net.kravos.sports/net.kravos.sports.ui.MainActivity}
-556:12-03 18:51:33.304  2689  2689 D nativeloader: Configuring clns-6 for other apk /data/app/~~223gbDLCjlCx9D4sDe8x1Q==/net.kravos.sports-LefKlIa1XWYy-kb_Y94qYw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~223gbDLCjlCx9D4sDe8x1Q==/net.kravos.sports-LefKlIa1XWYy-kb_Y94qYw==/lib/x86_64:/data/app/~~223gbDLCjlCx9D4sDe8x1Q==/net.kravos.sports-LefKlIa1XWYy-kb_Y94qYw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.sports
-577:12-03 18:51:33.327  2689  2689 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.sports: false
-578:12-03 18:51:33.327  2689  2689 V GraphicsEnvironment: net.kravos.sports is not listed in per-application setting
-880:12-03 18:51:33.815   523  2602 E JobScheduler.JobStatus: App net.kravos.sports became active but still in NEVER bucket
-917:12-03 18:51:33.867   842   842 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: net.kravos.sports, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
-1020:12-03 18:51:34.001   523   913 D ConnectivityService: requestNetwork for uid/pid:10192/2689 activeRequest: null callbackRequest: 75 [NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-1059:12-03 18:51:34.039   523   763 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
-1060:12-03 18:51:34.040   523   763 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
-1061:12-03 18:51:34.040   523   763 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
-1062:12-03 18:51:34.040   523   763 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=76, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
-1063:12-03 18:51:34.050   523  2602 D CoreBackPreview: Window{39a1e06 u0 net.kravos.sports/net.kravos.sports.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ee51fd5, mPriority=0, mIsAnimationCallback=false}
-1266:12-03 18:51:34.277  1056  1056 D CarrierSvcBindHelper: onPackageAdded: net.kravos.sports
-1373:12-03 18:51:34.580  1056  1351 D ImsResolver: maybeAddedImsService, packageName: net.kravos.sports
-1507:12-03 18:51:35.203   523   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
-1591:12-03 18:51:35.434   523  2599 I ImeTracker: net.kravos.sports:c74e1d5a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-1592:12-03 18:51:35.434   523  2599 I ImeTracker: net.kravos.sports:c74e1d5a: onCancelled at PHASE_SERVER_SHOULD_HIDE
-1593:12-03 18:51:35.441   523   542 I ActivityTaskManager: Displayed net.kravos.sports/.ui.MainActivity for user 0: +3s355ms
-1600:12-03 18:51:35.454  1572  1572 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.sports fieldId=0 fieldName=null extras=null}, false)
-1691:12-03 18:51:35.573   523  2604 D CoreBackPreview: Window{73a7308 u0 Splash Screen net.kravos.sports}: Setting back callback null
-1698:12-03 18:51:35.582   523  2604 W InputManager-JNI: Input channel object '73a7308 Splash Screen net.kravos.sports (client)' was disposed without first being removed with the input manager!
-1736:12-03 18:51:35.715   523   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
-1740:12-03 18:51:35.717   523   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
-1757:12-03 18:51:35.770  2689  3061 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (73989 b)
-2288:12-03 18:51:36.963  2689  2689 D WM-WorkerWrapper: Starting work for net.kravos.sports.work.WidgetWorker
-2290:12-03 18:51:36.982  2689  2894 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=0b9bc2bd-b07f-4a35-af0f-49935e0e79d8, tags={ net.kravos.sports.work.WidgetWorker } ]
-2295:12-03 18:51:36.993   523  2601 E JobScheduler.JobStatus: App net.kravos.sports became active but still in NEVER bucket
-2474:12-03 18:51:37.485  1056  1056 D CarrierSvcBindHelper: onPackageModified: net.kravos.sports
-2477:12-03 18:51:37.491  1056  1351 D ImsResolver: maybeAddedImsService, packageName: net.kravos.sports
-3826:12-03 18:51:39.493  2689  2689 V ActivityThread: getPackageInfo() caused update to cached ApplicationInfo for package net.kravos.sports
-3827:12-03 18:51:39.493  2689  2689 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=net.kravos.sports/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
-3949:12-03 18:51:39.845  2689  3529 D ProfileInstaller: Installing profile for net.kravos.sports
-4556:12-03 18:51:40.922  1691  1691 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.sports], userId:[0], reason:[package is added.].
-6633:12-03 18:51:45.068  1691  1691 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.sports.
-6634:12-03 18:51:45.069  1691  3637 I AiAiEcho: AppIndexer Package:[net.kravos.sports] UserProfile:[0] Enabled:[true].
-6635:12-03 18:51:45.069  1691  3637 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.sports], userId:[0], reason:[package is updated.].
-7158:12-03 18:51:45.949  1056  1056 D CarrierSvcBindHelper: onPackageModified: net.kravos.sports
-7166:12-03 18:51:45.955  1056  1351 D ImsResolver: maybeAddedImsService, packageName: net.kravos.sports
-8483:12-03 18:51:49.465  1691  1691 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.sports.
-8490:12-03 18:51:49.470  1691  2938 I AiAiEcho: AppIndexer Package:[net.kravos.sports] UserProfile:[0] Enabled:[true].
-8491:12-03 18:51:49.470  1691  2938 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.sports], userId:[0], reason:[package is updated.].
-9548:12-03 18:51:50.918  2689  3058 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (73989 b)
-9713:12-03 18:51:51.114  1491  3274 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.sports [CONTEXT service_id=258 ]
-9808:12-03 18:51:51.426  1435  2932 I FontLog : Package net.kravos.sports has no metadata [CONTEXT service_id=132 ]
-18717:12-03 18:52:03.983  4697  4697 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-18718:12-03 18:52:04.003  4697  4697 I AndroidRuntime: Using default boot image
-18719:12-03 18:52:04.003  4697  4697 I AndroidRuntime: Leaving lock profiling enabled
-18733:12-03 18:52:04.213  4697  4697 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-19321:12-03 18:52:05.559  4697  4697 D AndroidRuntime: Shutting down VM
-19550:12-03 18:52:06.065  2689  3145 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (73989 b)
-19687:12-03 18:52:06.685  2689  3061 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261201/0?countryCode=RS&locale=en&MD=1 -> 200 (108250 b)
-23925:12-03 18:52:16.206  5008  5008 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-23929:12-03 18:52:16.211  5008  5008 I AndroidRuntime: Using default boot image
-23930:12-03 18:52:16.215  5008  5008 I AndroidRuntime: Leaving lock profiling enabled
-24221:12-03 18:52:16.592  5008  5008 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-24704:12-03 18:52:17.718  5008  5008 D AndroidRuntime: Shutting down VM
-24963:12-03 18:52:18.891  2689  3059 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/lineups/soccer/1899617?locale=en -> 200 (2 b)
-24964:12-03 18:52:18.892  2689  3058 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/scoreboard/soccer/1899617?locale=en -> 200 (1456 b)
-24965:12-03 18:52:18.896  2689  3141 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/incidents/soccer/1899617?locale=en -> 200 (83 b)
-24966:12-03 18:52:18.897  2689  3152 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/statistics/soccer/1899617?locale=en -> 200 (2 b)
-40429:12-03 18:52:33.150  5650  5650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-40431:12-03 18:52:33.155  5650  5650 I AndroidRuntime: Using default boot image
-40432:12-03 18:52:33.155  5650  5650 I AndroidRuntime: Leaving lock profiling enabled
-40634:12-03 18:52:33.262  5650  5650 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-42455:12-03 18:52:34.300  5650  5650 D AndroidRuntime: Shutting down VM
-44194:12-03 18:52:42.491  6025  6025 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-44196:12-03 18:52:42.496  6025  6025 I AndroidRuntime: Using default boot image
-44197:12-03 18:52:42.496  6025  6025 I AndroidRuntime: Leaving lock profiling enabled
-44253:12-03 18:52:42.594  6025  6025 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-44673:12-03 18:52:43.641  6025  6025 D AndroidRuntime: Shutting down VM
-53115:12-03 18:52:55.253  6401  6401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-53127:12-03 18:52:55.270  6401  6401 I AndroidRuntime: Using default boot image
-53128:12-03 18:52:55.270  6401  6401 I AndroidRuntime: Leaving lock profiling enabled
-53403:12-03 18:52:55.605  6401  6401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54214:12-03 18:52:56.697  6401  6401 D AndroidRuntime: Shutting down VM
-58037:12-03 18:53:17.877  6594  6594 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58038:12-03 18:53:17.883  6594  6594 I AndroidRuntime: Using default boot image
-58039:12-03 18:53:17.883  6594  6594 I AndroidRuntime: Leaving lock profiling enabled
-58052:12-03 18:53:17.973  6594  6594 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58123:12-03 18:53:19.002  6594  6594 D AndroidRuntime: Shutting down VM
-58215:12-03 18:53:27.054  6616  6616 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58216:12-03 18:53:27.058  6616  6616 I AndroidRuntime: Using default boot image
-58217:12-03 18:53:27.058  6616  6616 I AndroidRuntime: Leaving lock profiling enabled
-58230:12-03 18:53:27.138  6616  6616 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58286:12-03 18:53:28.168  6616  6616 D AndroidRuntime: Shutting down VM
-58364:12-03 18:53:29.230  2689  3152 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/euro-u-19-women/round-1-league-a-group-1/0?locale=en&MD=1 -> 200 (8275 b)
-58748:12-03 18:53:36.449  6686  6686 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58750:12-03 18:53:36.458  6686  6686 I AndroidRuntime: Using default boot image
-58751:12-03 18:53:36.458  6686  6686 I AndroidRuntime: Leaving lock profiling enabled
-58790:12-03 18:53:36.564  6686  6686 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-59365:12-03 18:53:37.684  6686  6686 D AndroidRuntime: Shutting down VM
-59600:12-03 18:53:46.863  2689  3152 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (73892 b)
-59621:12-03 18:53:48.766  6777  6777 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-59622:12-03 18:53:48.770  6777  6777 I AndroidRuntime: Using default boot image
-59623:12-03 18:53:48.770  6777  6777 I AndroidRuntime: Leaving lock profiling enabled
-59715:12-03 18:53:48.878  6777  6777 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-59889:12-03 18:53:49.985  6777  6777 D AndroidRuntime: Shutting down VM
-60050:12-03 18:54:00.163  6826  6826 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60051:12-03 18:54:00.166  6826  6826 I AndroidRuntime: Using default boot image
-60052:12-03 18:54:00.166  6826  6826 I AndroidRuntime: Leaving lock profiling enabled
-60065:12-03 18:54:00.244  6826  6826 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60122:12-03 18:54:01.285  6826  6826 D AndroidRuntime: Shutting down VM
-60188:12-03 18:54:01.994  2689  3152 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (73892 b)
-60194:12-03 18:54:07.229  6844  6844 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60195:12-03 18:54:07.233  6844  6844 I AndroidRuntime: Using default boot image
-60196:12-03 18:54:07.233  6844  6844 I AndroidRuntime: Leaving lock profiling enabled
-60209:12-03 18:54:07.312  6844  6844 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60275:12-03 18:54:08.364  6844  6844 D AndroidRuntime: Shutting down VM
-60369:12-03 18:54:09.384  2689  3141 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/basketball/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (52801 b)
-60370:12-03 18:54:09.403  2689  6870 I KravosSports: GET https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games -> 200 (753892 b)
-60371:12-03 18:54:09.418  2689  6871 I KravosSports: GET https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games -> 200 (456816 b)
-60397:12-03 18:54:09.516  2689  6871 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=141&seasoncode=E2026 -> 200 (912 b)
-60398:12-03 18:54:09.522  2689  6870 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=144&seasoncode=E2026 -> 200 (960 b)
-60399:12-03 18:54:09.523  2689  6872 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=142&seasoncode=E2026 -> 200 (941 b)
-60513:12-03 18:54:18.442  6945  6945 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60514:12-03 18:54:18.446  6945  6945 I AndroidRuntime: Using default boot image
-60515:12-03 18:54:18.446  6945  6945 I AndroidRuntime: Leaving lock profiling enabled
-60528:12-03 18:54:18.522  6945  6945 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60588:12-03 18:54:19.566  6945  6945 D AndroidRuntime: Shutting down VM
-60655:12-03 18:54:24.556  2689  6937 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=142&seasoncode=E2026 -> 200 (941 b)
-60656:12-03 18:54:24.556  2689  6935 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=144&seasoncode=E2026 -> 200 (960 b)
-60657:12-03 18:54:24.558  2689  3152 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=141&seasoncode=E2026 -> 200 (912 b)
-60658:12-03 18:54:24.645  2689  6936 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/basketball/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (52801 b)
-60668:12-03 18:54:29.619  6968  6968 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60669:12-03 18:54:29.622  6968  6968 I AndroidRuntime: Using default boot image
-60670:12-03 18:54:29.622  6968  6968 I AndroidRuntime: Leaving lock profiling enabled
-60683:12-03 18:54:29.699  6968  6968 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60740:12-03 18:54:30.737  6968  6968 D AndroidRuntime: Shutting down VM
-60918:12-03 18:54:38.750   841   877 V WindowManagerShell: Transition requested: android.os.BinderProxy@51d7406 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} numActivities=0 lastActiveTime=43786 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@9886ac7} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-61097:12-03 18:54:39.696  2689  6936 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=141&seasoncode=E2026 -> 200 (912 b)
-61098:12-03 18:54:39.697  2689  6935 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=144&seasoncode=E2026 -> 200 (960 b)
-61099:12-03 18:54:39.698  2689  6936 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=142&seasoncode=E2026 -> 200 (941 b)
-61104:12-03 18:54:39.915  2689  3152 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/basketball/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (52802 b)
-61123:12-03 18:54:40.024   523   542 V WindowManager: Sent Transition #7 createdAt=12-03 18:54:38.750 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} numActivities=0 lastActiveTime=43786 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{65820f6 Task{98150eb #8 type=standard A=10192:net.kravos.sports}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-61125:12-03 18:54:40.024   523   542 V WindowManager:     info={id=7 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{9819764 Task{42f6f72 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb3fdd28 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{65820f6 Task{98150eb #8 type=standard A=10192:net.kravos.sports}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x7dcb7b8 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fd04fba token=android.os.Binder@4f7dc44})/@0x6a7305e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-61194:12-03 18:54:40.578   523   913 D CoreBackPreview: Window{39a1e06 u0 net.kravos.sports/net.kravos.sports.ui.MainActivity}: Setting back callback null
-61195:12-03 18:54:40.592   523   598 W InputManager-JNI: Input channel object '39a1e06 net.kravos.sports/net.kravos.sports.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-61196:12-03 18:54:40.609  2689  2689 D WM-WorkerWrapper: Starting work for net.kravos.sports.work.WidgetWorker
-61199:12-03 18:54:40.665  2689  2894 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=7b096bb7-744b-4b7c-9b66-06d34e559d7e, tags={ net.kravos.sports.work.WidgetWorker } ]
-61205:12-03 18:54:40.865  7032  7032 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61206:12-03 18:54:40.869  7032  7032 I AndroidRuntime: Using default boot image
-61207:12-03 18:54:40.869  7032  7032 I AndroidRuntime: Leaving lock profiling enabled
-61221:12-03 18:54:40.956  7032  7032 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61270:12-03 18:54:41.981  7032  7032 D AndroidRuntime: Shutting down VM
-61354:12-03 18:54:50.669   523   616 D ActivityManager: freezing 2689 net.kravos.sports
-61365:12-03 18:54:52.131  7053  7053 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61366:12-03 18:54:52.134  7053  7053 I AndroidRuntime: Using default boot image
-61367:12-03 18:54:52.134  7053  7053 I AndroidRuntime: Leaving lock profiling enabled
-61380:12-03 18:54:52.215  7053  7053 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61438:12-03 18:54:53.235  7053  7053 D AndroidRuntime: Shutting down VM
-61536:12-03 18:55:03.385  7076  7076 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61537:12-03 18:55:03.389  7076  7076 I AndroidRuntime: Using default boot image
-61538:12-03 18:55:03.389  7076  7076 I AndroidRuntime: Leaving lock profiling enabled
-61552:12-03 18:55:03.473  7076  7076 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61605:12-03 18:55:04.495  7076  7076 D AndroidRuntime: Shutting down VM
-61746:12-03 18:55:12.426  7094  7094 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61747:12-03 18:55:12.430  7094  7094 I AndroidRuntime: Using default boot image
-61748:12-03 18:55:12.430  7094  7094 I AndroidRuntime: Leaving lock profiling enabled
-61761:12-03 18:55:12.507  7094  7094 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61816:12-03 18:55:13.526  7094  7094 D AndroidRuntime: Shutting down VM
-61905:12-03 18:55:22.673  7119  7119 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61906:12-03 18:55:22.677  7119  7119 I AndroidRuntime: Using default boot image
-61907:12-03 18:55:22.677  7119  7119 I AndroidRuntime: Leaving lock profiling enabled
-61920:12-03 18:55:22.757  7119  7119 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61971:12-03 18:55:23.774  7119  7119 D AndroidRuntime: Shutting down VM
-62055:12-03 18:55:33.923  7143  7143 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-62056:12-03 18:55:33.926  7143  7143 I AndroidRuntime: Using default boot image
-62057:12-03 18:55:33.926  7143  7143 I AndroidRuntime: Leaving lock profiling enabled
-62070:12-03 18:55:34.003  7143  7143 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-62129:12-03 18:55:35.025  7143  7143 D AndroidRuntime: Shutting down VM
-62212:12-03 18:55:47.188  7172  7172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-62213:12-03 18:55:47.191  7172  7172 I AndroidRuntime: Using default boot image
-62214:12-03 18:55:47.191  7172  7172 I AndroidRuntime: Leaving lock profiling enabled
-62227:12-03 18:55:47.271  7172  7172 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-62276:12-03 18:55:48.300  7172  7172 D AndroidRuntime: Shutting down VM
-62357:12-03 18:55:54.239  7191  7191 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-62358:12-03 18:55:54.242  7191  7191 I AndroidRuntime: Using default boot image
-62359:12-03 18:55:54.242  7191  7191 I AndroidRuntime: Leaving lock profiling enabled
-62373:12-03 18:55:54.320  7191  7191 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-62432:12-03 18:55:55.343  7191  7191 D AndroidRuntime: Shutting down VM
-64278:12-03 18:56:07.633  7276  7276 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-64279:12-03 18:56:07.636  7276  7276 I AndroidRuntime: Using default boot image
-64280:12-03 18:56:07.636  7276  7276 I AndroidRuntime: Leaving lock profiling enabled
-64293:12-03 18:56:07.715  7276  7276 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-64340:12-03 18:56:08.744  7276  7276 D AndroidRuntime: Shutting down VM
-64447:12-03 18:56:14.873  7298  7298 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-64448:12-03 18:56:14.877  7298  7298 I AndroidRuntime: Using default boot image
-64449:12-03 18:56:14.877  7298  7298 I AndroidRuntime: Leaving lock profiling enabled
-64462:12-03 18:56:14.954  7298  7298 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-64511:12-03 18:56:15.984  7298  7298 D AndroidRuntime: Shutting down VM
-64602:12-03 18:56:28.109  7325  7325 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-64603:12-03 18:56:28.112  7325  7325 I AndroidRuntime: Using default boot image
-64604:12-03 18:56:28.112  7325  7325 I AndroidRuntime: Leaving lock profiling enabled
-64617:12-03 18:56:28.187  7325  7325 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-64665:12-03 18:56:29.210  7325  7325 D AndroidRuntime: Shutting down VM
-64743:12-03 18:56:35.135  7343  7343 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-64744:12-03 18:56:35.139  7343  7343 I AndroidRuntime: Using default boot image
-64745:12-03 18:56:35.139  7343  7343 I AndroidRuntime: Leaving lock profiling enabled
-64758:12-03 18:56:35.219  7343  7343 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-64869:12-03 18:56:36.251  7343  7343 D AndroidRuntime: Shutting down VM
+115:12-03 19:01:27.784   518  1708 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.sports (target sdk:35) -> false
+128:12-03 19:01:27.801   518  1708 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+220:12-03 19:01:27.957   518  1701 D CoreBackPreview: Window{d2b6d7e u0 Splash Screen net.kravos.sports}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@17547e1, mPriority=0, mIsAnimationCallback=false}
+416:12-03 19:01:28.283   518   801 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='net.kravos.sports, mAppProcessToken='null'}
+515:12-03 19:01:28.457   518   548 I ActivityManager: Start proc 2595:net.kravos.sports/u0a192 for next-top-activity {net.kravos.sports/net.kravos.sports.ui.MainActivity}
+612:12-03 19:01:28.532   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
+638:12-03 19:01:28.616   518   537 V WindowManager:     info={id=5 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{43fd9dd Task{67370a0 #8 type=standard A=10192:net.kravos.sports}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0xf97ec16 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{17f4952 Task{4aca21e #1 type=home}}} m=TO_BACK f=NONE leash=Surface(name=Task=1)/@0xd717f14 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+729:12-03 19:01:28.705   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
+786:12-03 19:01:28.792  2595  2595 D nativeloader: Configuring clns-6 for other apk /data/app/~~76_7-Hj1-tnPYCWlHMEXMA==/net.kravos.sports-nHzle0Xp8-Ftuf6QOGDowA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~76_7-Hj1-tnPYCWlHMEXMA==/net.kravos.sports-nHzle0Xp8-Ftuf6QOGDowA==/lib/x86_64:/data/app/~~76_7-Hj1-tnPYCWlHMEXMA==/net.kravos.sports-nHzle0Xp8-Ftuf6QOGDowA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.sports
+794:12-03 19:01:28.798  2595  2595 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.sports: false
+795:12-03 19:01:28.798  2595  2595 V GraphicsEnvironment: net.kravos.sports is not listed in per-application setting
+852:12-03 19:01:28.845  1093  1133 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity}
+883:12-03 19:01:28.854   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
+942:12-03 19:01:29.023   518   949 E JobScheduler.JobStatus: App net.kravos.sports became active but still in NEVER bucket
+944:12-03 19:01:29.027   518   820 D CoreBackPreview: Window{4029c9a u0 net.kravos.sports/net.kravos.sports.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@298d1c0, mPriority=0, mIsAnimationCallback=false}
+965:12-03 19:01:29.107   518  2016 D ConnectivityService: requestNetwork for uid/pid:10192/2595 activeRequest: null callbackRequest: 72 [NetworkRequest [ REQUEST id=73, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+968:12-03 19:01:29.128   518   753 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=73, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
+970:12-03 19:01:29.128   518   753 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=73, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
+971:12-03 19:01:29.128   518   753 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=73, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
+972:12-03 19:01:29.128   518   753 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=73, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.sports UnderlyingNetworks: Null] ]
+1361:12-03 19:01:30.182   518   537 I ActivityTaskManager: Displayed net.kravos.sports/.ui.MainActivity for user 0: +2s411ms
+1372:12-03 19:01:30.201   518  1708 W InputManager-JNI: Input channel object 'd2b6d7e Splash Screen net.kravos.sports (client)' was disposed without first being removed with the input manager!
+1373:12-03 19:01:30.202   518   893 D CoreBackPreview: Window{d2b6d7e u0 Splash Screen net.kravos.sports EXITING}: Setting back callback null
+1421:12-03 19:01:30.376  1044  1044 D CarrierSvcBindHelper: onPackageAdded: net.kravos.sports
+1427:12-03 19:01:30.387  1044  1328 D ImsResolver: maybeAddedImsService, packageName: net.kravos.sports
+1451:12-03 19:01:30.425  2595  2595 D WM-WorkerWrapper: Starting work for net.kravos.sports.work.WidgetWorker
+1470:12-03 19:01:30.433   834   834 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: net.kravos.sports, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+1594:12-03 19:01:30.680   518  2021 I ImeTracker: net.kravos.sports:5ab9a3c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+1595:12-03 19:01:30.680   518  2021 I ImeTracker: net.kravos.sports:5ab9a3c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+1598:12-03 19:01:30.685  1487  1487 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.sports fieldId=0 fieldName=null extras=null}, false)
+1630:12-03 19:01:30.759  2595  2745 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=806cc82b-dbad-428c-b43e-19041f89509b, tags={ net.kravos.sports.work.WidgetWorker } ]
+1667:12-03 19:01:30.813   518  2018 E JobScheduler.JobStatus: App net.kravos.sports became active but still in NEVER bucket
+1716:12-03 19:01:30.872  1044  1044 D CarrierSvcBindHelper: onPackageModified: net.kravos.sports
+1969:12-03 19:01:31.052  1044  1328 D ImsResolver: maybeAddedImsService, packageName: net.kravos.sports
+1975:12-03 19:01:31.074  2595  2809 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (74111 b)
+3906:12-03 19:01:33.496  1560  1560 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.sports], userId:[0], reason:[package is added.].
+4234:12-03 19:01:34.014  2595  3362 D ProfileInstaller: Installing profile for net.kravos.sports
+4270:12-03 19:01:34.088  1093  1133 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity}
+4386:12-03 19:01:34.318  2595  2595 V ActivityThread: getPackageInfo() caused update to cached ApplicationInfo for package net.kravos.sports
+4387:12-03 19:01:34.323  2595  2595 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=net.kravos.sports/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
+4714:12-03 19:01:34.564  1044  1044 D CarrierSvcBindHelper: onPackageModified: net.kravos.sports
+4718:12-03 19:01:34.575  1044  1328 D ImsResolver: maybeAddedImsService, packageName: net.kravos.sports
+5844:12-03 19:01:36.480  1560  1560 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.sports.
+5845:12-03 19:01:36.482  1560  2873 I AiAiEcho: AppIndexer Package:[net.kravos.sports] UserProfile:[0] Enabled:[true].
+5846:12-03 19:01:36.482  1560  2873 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.sports], userId:[0], reason:[package is updated.].
+5875:12-03 19:01:36.559   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
+6030:12-03 19:01:36.633   518   546 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.sports/net.kravos.sports.widget.ScoresWidgetReceiver} won't be persisted.
+7838:12-03 19:01:38.457  1560  1560 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.sports.
+7839:12-03 19:01:38.457  1560  3315 I AiAiEcho: AppIndexer Package:[net.kravos.sports] UserProfile:[0] Enabled:[true].
+7840:12-03 19:01:38.457  1560  3315 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.sports], userId:[0], reason:[package is updated.].
+10231:12-03 19:01:42.611  1428  3494 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.sports [CONTEXT service_id=258 ]
+10238:12-03 19:01:42.625  1382  4321 I FontLog : Package net.kravos.sports has no metadata [CONTEXT service_id=132 ]
+15949:12-03 19:01:46.265  2595  3052 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (74111 b)
+24391:12-03 19:01:59.375  4874  4874 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+24396:12-03 19:01:59.393  4874  4874 I AndroidRuntime: Using default boot image
+24397:12-03 19:01:59.393  4874  4874 I AndroidRuntime: Leaving lock profiling enabled
+24481:12-03 19:01:59.717  4874  4874 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+25451:12-03 19:02:00.916  4874  4874 D AndroidRuntime: Shutting down VM
+25746:12-03 19:02:01.421  2595  2809 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (74111 b)
+26275:12-03 19:02:02.129  2595  3053 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261201/0?countryCode=RS&locale=en&MD=1 -> 200 (108250 b)
+37058:12-03 19:02:11.192  5257  5257 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+37061:12-03 19:02:11.196  5257  5257 I AndroidRuntime: Using default boot image
+37062:12-03 19:02:11.196  5257  5257 I AndroidRuntime: Leaving lock profiling enabled
+37131:12-03 19:02:11.329  5257  5257 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+37748:12-03 19:02:12.437  5257  5257 D AndroidRuntime: Shutting down VM
+38290:12-03 19:02:13.625  2595  3052 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/scoreboard/soccer/1923252?locale=en -> 200 (1207 b)
+38292:12-03 19:02:13.629  2595  2848 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/incidents/soccer/1923252?locale=en -> 200 (259 b)
+38295:12-03 19:02:13.634  2595  3053 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/statistics/soccer/1923252?locale=en -> 200 (2 b)
+38296:12-03 19:02:13.635  2595  2809 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/lineups/soccer/1923252?locale=en -> 200 (2 b)
+55075:12-03 19:02:27.911  6015  6015 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55076:12-03 19:02:27.915  6015  6015 I AndroidRuntime: Using default boot image
+55077:12-03 19:02:27.915  6015  6015 I AndroidRuntime: Leaving lock profiling enabled
+55090:12-03 19:02:28.020  6015  6015 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55229:12-03 19:02:29.048  6015  6015 D AndroidRuntime: Shutting down VM
+55476:12-03 19:02:37.096  6060  6060 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55477:12-03 19:02:37.099  6060  6060 I AndroidRuntime: Using default boot image
+55478:12-03 19:02:37.099  6060  6060 I AndroidRuntime: Leaving lock profiling enabled
+55491:12-03 19:02:37.184  6060  6060 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55610:12-03 19:02:38.217  6060  6060 D AndroidRuntime: Shutting down VM
+56279:12-03 19:02:48.905  6137  6137 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56280:12-03 19:02:48.912  6137  6137 I AndroidRuntime: Using default boot image
+56281:12-03 19:02:48.912  6137  6137 I AndroidRuntime: Leaving lock profiling enabled
+56320:12-03 19:02:49.145  6137  6137 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56408:12-03 19:02:50.243  6137  6137 D AndroidRuntime: Shutting down VM
+56575:12-03 19:03:11.329  6198  6198 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56576:12-03 19:03:11.332  6198  6198 I AndroidRuntime: Using default boot image
+56577:12-03 19:03:11.332  6198  6198 I AndroidRuntime: Leaving lock profiling enabled
+56590:12-03 19:03:11.399  6198  6198 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56647:12-03 19:03:12.428  6198  6198 D AndroidRuntime: Shutting down VM
+57404:12-03 19:03:20.481  6301  6301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57405:12-03 19:03:20.484  6301  6301 I AndroidRuntime: Using default boot image
+57406:12-03 19:03:20.484  6301  6301 I AndroidRuntime: Leaving lock profiling enabled
+57419:12-03 19:03:20.546  6301  6301 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57478:12-03 19:03:21.575  6301  6301 D AndroidRuntime: Shutting down VM
+57551:12-03 19:03:22.594  2595  3053 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/intl/knockout-stages/0?locale=en&MD=1 -> 200 (15092 b)
+57907:12-03 19:03:29.645  6349  6349 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57908:12-03 19:03:29.649  6349  6349 I AndroidRuntime: Using default boot image
+57909:12-03 19:03:29.649  6349  6349 I AndroidRuntime: Leaving lock profiling enabled
+57922:12-03 19:03:29.715  6349  6349 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57972:12-03 19:03:30.742  6349  6349 D AndroidRuntime: Shutting down VM
+58122:12-03 19:03:39.888  2595  3053 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (74156 b)
+58124:12-03 19:03:41.770  6389  6389 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58125:12-03 19:03:41.773  6389  6389 I AndroidRuntime: Using default boot image
+58126:12-03 19:03:41.773  6389  6389 I AndroidRuntime: Leaving lock profiling enabled
+58139:12-03 19:03:41.837  6389  6389 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58237:12-03 19:03:42.873  6389  6389 D AndroidRuntime: Shutting down VM
+58469:12-03 19:03:52.882  6432  6432 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58470:12-03 19:03:52.885  6432  6432 I AndroidRuntime: Using default boot image
+58471:12-03 19:03:52.885  6432  6432 I AndroidRuntime: Leaving lock profiling enabled
+58484:12-03 19:03:52.948  6432  6432 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58534:12-03 19:03:53.979  6432  6432 D AndroidRuntime: Shutting down VM
+58607:12-03 19:03:55.022  2595  3053 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (74156 b)
+58695:12-03 19:03:59.878  6461  6461 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58696:12-03 19:03:59.881  6461  6461 I AndroidRuntime: Using default boot image
+58697:12-03 19:03:59.881  6461  6461 I AndroidRuntime: Leaving lock profiling enabled
+58710:12-03 19:03:59.939  6461  6461 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58764:12-03 19:04:00.964  6461  6461 D AndroidRuntime: Shutting down VM
+58859:12-03 19:04:01.983  2595  2809 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/basketball/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (53319 b)
+58860:12-03 19:04:02.105  2595  6484 I KravosSports: GET https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games -> 200 (456816 b)
+58861:12-03 19:04:02.159  2595  3053 I KravosSports: GET https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games -> 200 (753892 b)
+58896:12-03 19:04:02.382  2595  2809 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=143&seasoncode=E2026 -> 200 (887 b)
+58897:12-03 19:04:02.388  2595  6483 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=142&seasoncode=E2026 -> 200 (946 b)
+58898:12-03 19:04:02.388  2595  6484 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=141&seasoncode=E2026 -> 200 (915 b)
+58899:12-03 19:04:02.408  2595  6485 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=144&seasoncode=E2026 -> 200 (963 b)
+59005:12-03 19:04:10.982  6560  6560 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59006:12-03 19:04:10.985  6560  6560 I AndroidRuntime: Using default boot image
+59007:12-03 19:04:10.985  6560  6560 I AndroidRuntime: Leaving lock profiling enabled
+59020:12-03 19:04:11.042  6560  6560 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59068:12-03 19:04:12.067  6560  6560 D AndroidRuntime: Shutting down VM
+59189:12-03 19:04:17.424  2595  6549 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=143&seasoncode=E2026 -> 200 (887 b)
+59190:12-03 19:04:17.425  2595  6483 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=144&seasoncode=E2026 -> 200 (963 b)
+59191:12-03 19:04:17.425  2595  6484 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=141&seasoncode=E2026 -> 200 (915 b)
+59192:12-03 19:04:17.426  2595  6494 I KravosSports: GET https://live.euroleague.net/api/Header?gamecode=142&seasoncode=E2026 -> 200 (946 b)
+59193:12-03 19:04:17.539  2595  6552 I KravosSports: GET https://prod-cdn-public-api.livescore.com/v1/api/app/date/basketball/20261203/0?countryCode=RS&locale=en&MD=1 -> 200 (53319 b)
+59207:12-03 19:04:22.068  6594  6594 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59208:12-03 19:04:22.070  6594  6594 I AndroidRuntime: Using default boot image
+59209:12-03 19:04:22.070  6594  6594 I AndroidRuntime: Leaving lock profiling enabled
+59222:12-03 19:04:22.126  6594  6594 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59293:12-03 19:04:23.156  6594  6594 D AndroidRuntime: Shutting down VM
+59357:12-03 19:04:31.121   832   863 V WindowManagerShell: Transition requested: android.os.BinderProxy@aece10e TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} numActivities=0 lastActiveTime=33573 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@242472f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+59528:12-03 19:04:31.959   518   537 V WindowManager: Sent Transition #6 createdAt=12-03 19:04:31.120 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.sports/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.sports/net.kravos.sports.ui.MainActivity} numActivities=0 lastActiveTime=33573 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{43fd9dd Task{67370a0 #8 type=standard A=10192:net.kravos.sports}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+59530:12-03 19:04:31.959   518   537 V WindowManager:     info={id=6 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{17f4952 Task{4aca21e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xd717f14 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{43fd9dd Task{67370a0 #8 type=standard A=10192:net.kravos.sports}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0xf97ec16 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{53c8d82 token=android.os.Binder@233d0cd})/@0x5f1f04e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+59606:12-03 19:04:32.626   518  1985 D CoreBackPreview: Window{4029c9a u0 net.kravos.sports/net.kravos.sports.ui.MainActivity}: Setting back callback null
+59608:12-03 19:04:32.631   518  1985 W InputManager-JNI: Input channel object '4029c9a net.kravos.sports/net.kravos.sports.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+59610:12-03 19:04:32.642  2595  2595 D WM-WorkerWrapper: Starting work for net.kravos.sports.work.WidgetWorker
+59614:12-03 19:04:32.678  2595  2745 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=c31718a1-137d-40d8-97f3-dd6dd99e304c, tags={ net.kravos.sports.work.WidgetWorker } ]
+59621:12-03 19:04:33.174  6637  6637 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59622:12-03 19:04:33.177  6637  6637 I AndroidRuntime: Using default boot image
+59623:12-03 19:04:33.177  6637  6637 I AndroidRuntime: Leaving lock profiling enabled
+59636:12-03 19:04:33.237  6637  6637 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59696:12-03 19:04:34.259  6637  6637 D AndroidRuntime: Shutting down VM
+59770:12-03 19:04:42.687   518   606 D ActivityManager: freezing 2595 net.kravos.sports
+59778:12-03 19:04:44.347  6658  6658 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59779:12-03 19:04:44.350  6658  6658 I AndroidRuntime: Using default boot image
+59780:12-03 19:04:44.350  6658  6658 I AndroidRuntime: Leaving lock profiling enabled
+59794:12-03 19:04:44.417  6658  6658 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59839:12-03 19:04:45.434  6658  6658 D AndroidRuntime: Shutting down VM
+59926:12-03 19:04:55.520  6682  6682 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59927:12-03 19:04:55.522  6682  6682 I AndroidRuntime: Using default boot image
+59928:12-03 19:04:55.522  6682  6682 I AndroidRuntime: Leaving lock profiling enabled
+59941:12-03 19:04:55.582  6682  6682 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59990:12-03 19:04:56.597  6682  6682 D AndroidRuntime: Shutting down VM
+60077:12-03 19:05:04.504  6698  6698 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60078:12-03 19:05:04.507  6698  6698 I AndroidRuntime: Using default boot image
+60079:12-03 19:05:04.507  6698  6698 I AndroidRuntime: Leaving lock profiling enabled
+60093:12-03 19:05:04.569  6698  6698 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60142:12-03 19:05:05.588  6698  6698 D AndroidRuntime: Shutting down VM
+60237:12-03 19:05:14.678  6725  6725 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60238:12-03 19:05:14.681  6725  6725 I AndroidRuntime: Using default boot image
+60239:12-03 19:05:14.681  6725  6725 I AndroidRuntime: Leaving lock profiling enabled
+60252:12-03 19:05:14.741  6725  6725 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60315:12-03 19:05:15.766  6725  6725 D AndroidRuntime: Shutting down VM
+60389:12-03 19:05:25.841  6746  6746 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60390:12-03 19:05:25.844  6746  6746 I AndroidRuntime: Using default boot image
+60391:12-03 19:05:25.844  6746  6746 I AndroidRuntime: Leaving lock profiling enabled
+60404:12-03 19:05:25.903  6746  6746 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60451:12-03 19:05:26.922  6746  6746 D AndroidRuntime: Shutting down VM
+60543:12-03 19:05:39.015  6775  6775 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60544:12-03 19:05:39.018  6775  6775 I AndroidRuntime: Using default boot image
+60545:12-03 19:05:39.018  6775  6775 I AndroidRuntime: Leaving lock profiling enabled
+60558:12-03 19:05:39.075  6775  6775 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60619:12-03 19:05:40.096  6775  6775 D AndroidRuntime: Shutting down VM
+60685:12-03 19:05:45.994  6795  6795 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60686:12-03 19:05:45.997  6795  6795 I AndroidRuntime: Using default boot image
+60687:12-03 19:05:45.997  6795  6795 I AndroidRuntime: Leaving lock profiling enabled
+60700:12-03 19:05:46.054  6795  6795 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60752:12-03 19:05:47.071  6795  6795 D AndroidRuntime: Shutting down VM
+61012:12-03 19:05:58.186  6825  6825 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61013:12-03 19:05:58.189  6825  6825 I AndroidRuntime: Using default boot image
+61014:12-03 19:05:58.189  6825  6825 I AndroidRuntime: Leaving lock profiling enabled
+61027:12-03 19:05:58.248  6825  6825 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61082:12-03 19:05:59.278  6825  6825 D AndroidRuntime: Shutting down VM
+61166:12-03 19:06:05.356  6849  6849 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61167:12-03 19:06:05.359  6849  6849 I AndroidRuntime: Using default boot image
+61168:12-03 19:06:05.359  6849  6849 I AndroidRuntime: Leaving lock profiling enabled
+61181:12-03 19:06:05.418  6849  6849 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61229:12-03 19:06:06.438  6849  6849 D AndroidRuntime: Shutting down VM
+61322:12-03 19:06:18.563  6874  6874 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61323:12-03 19:06:18.566  6874  6874 I AndroidRuntime: Using default boot image
+61324:12-03 19:06:18.566  6874  6874 I AndroidRuntime: Leaving lock profiling enabled
+61337:12-03 19:06:18.626  6874  6874 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61394:12-03 19:06:19.653  6874  6874 D AndroidRuntime: Shutting down VM
+61471:12-03 19:06:25.553  6899  6899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61472:12-03 19:06:25.556  6899  6899 I AndroidRuntime: Using default boot image
+61473:12-03 19:06:25.556  6899  6899 I AndroidRuntime: Leaving lock profiling enabled
+61486:12-03 19:06:25.616  6899  6899 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61548:12-03 19:06:26.634  6899  6899 D AndroidRuntime: Shutting down VM
