@@ -1,32 +1,27 @@
-200 len=298784 t0 keys=['Nm', 'ID', 'tbd', 'Img', 'Abr', 'firstColor', 'secondColor', 'Pids', 'CoNm', 'CoId', 'HasVideo', 'NewsTag', 'national', 'HasSquad', 'TO', 'Feed']
-   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/details?locale=en&MD=1
-404 len=139 t1 keys=['title', 'status', 'detail', 'instance']
-   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/fixtures?locale=en&MD=1
-404 len=137 t2 keys=['title', 'status', 'detail', 'instance']
-   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/results?locale=en&MD=1
-404 len=53 t3 keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/team/2773/details?locale=en&MD=1
-404 len=53 t4 keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/team/2773/1?locale=en&MD=1
-404 len=125 t5 keys=['title', 'status', 'detail', 'instance']
-   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/1?locale=en&MD=1
-404 len=158 t6 keys=['type', 'title', 'status', 'detail', 'instance']
-   https://prod-cdn-search-api.livescore.com/api/v2/search/soccer/arsenal?MD=1
-404 len=548 t7 keys=b'<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n'
-   https://prod-cdn-search-api.livescore.com/api/v1/search/soccer/arsenal?MD=1
-ERR len=52 t8 keys=b'<urlopen error [Errno -2] Name or service not known>'
-   https://search-api.livescore.com/api/v2/search/soccer/arsenal?MD=1
-404 len=53 t9 keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/search/soccer/arsenal?locale=en&MD=1
-404 len=160 t10 keys=['type', 'title', 'status', 'detail', 'instance']
-   https://prod-cdn-search-api.livescore.com/api/v2/search/soccer/partizan?MD=1
-200 len=124437 t11 keys=['Stages']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/serbia/super-liga/1?locale=en&MD=1
-410 len=0 t12 keys=b''
-   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/serbia/superliga/1?locale=en&MD=1
-200 len=322866 t13 keys=['Stages']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/champions-league/league-stage/1?locale=en&MD=1
-404 len=53 t14 keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/categories/soccer/1?locale=en&MD=1
-200 len=16025 t15 keys=['Stages']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/category/soccer/serbia/1?locale=en&MD=1
+200 champions-league/league-stage: [('Champions League', 'League Stage', 144, True)]
+200 europa-league/league-stage: [('Europa League', 'League Stage', 144, True)]
+200 conference-league/league-stage: [('Conference League', 'League Stage', 108, True)]
+410 europa-conference-league/league-stage
+200 serbia/super-liga: [('Super Liga', 'Super Liga', 182, True)]
+200 serbia/prva-liga: [(None, 'Prva Liga', 240, True)]
+200 serbia/serbian-cup: [(None, 'Serbian Cup', 7, False)]
+200 england/premier-league: [('Premier League', 'Premier League', 380, True)]
+200 spain/laliga: [('LaLiga', 'LaLiga', 380, True)]
+200 italy/serie-a: [('Serie A', 'Serie A', 380, True)]
+200 germany/bundesliga: [('Bundesliga', 'Bundesliga', 306, True)]
+200 france/ligue-1: [('Ligue 1', 'Ligue 1', 306, True)]
+200 croatia/1st-league: [(None, 'HNL', 180, True)]
+200 bosnia/premier-league: [(None, 'Premier League', 180, True)]
+200 slovenia/prva-liga: [('Prva Liga', 'Prva Liga', 180, True)]
+200 holland/eredivisie: [('Eredivisie', 'Eredivisie', 306, True)]
+410 portugal/liga-portugal
+200 portugal/primeira-liga: [('Primeira Liga', 'Primeira Liga', 306, True)]
+200 turkey/super-lig: [('Süper Lig', 'Süper Lig', 306, True)]
+200 greece/super-league: [('Super League', 'Super League', 182, True)]
+200 scotland/scotland-premiership: [('Premiership', 'Premiership', 198, True)]
+200 england/championship: [('Championship', 'Championship', 552, True)]
+200 live/soccer/1: [('spain', 'copa-del-rey-round-2-2024-2025'), ('holland', 'knvb-beker-round-2'), ('saudi-arabia', 'saudi-professional-league'), ('sweden', 'allsvenskan-qualification'), ('croatia', '1st-league'), ('albania', 'kategoria-superiore'), ('cyprus', '1-division'), ('egypt', 'league-cup-group-a')]
+200 category/soccer/europa-league/1: [('europa-league', 'league-stage'), ('europa-league', 'qualification'), ('europa-league', 'final'), ('europa-league', 'semi-finals'), ('europa-league', 'quarter-finals'), ('europa-league', 'round-of-16'), ('europa-league', 'knockout-round-play-offs'), ('europa-league', 'league-stage-2025-2026')]
+200 category/soccer/conference-league/1: [('conference-league', 'league-stage'), ('conference-league', 'qualification'), ('conference-league', 'final'), ('conference-league', 'semi-finals'), ('conference-league', 'quarter-finals'), ('conference-league', 'round-of-16'), ('conference-league', 'knockout-round-play-offs')]
+200 category/soccer/portugal/1: [('portugal', 'primeira-liga'), ('portugal', 'primeira-liga-qualification'), ('portugal', 'league-cup-quarter-finals'), ('portugal', 'super-cup'), ('portugal', 'league-cup-round-3-group-d-2023-2024'), ('portugal', 'portugal-cup-round-5'), ('portugal', 'portugal-cup-round-4'), ('portugal', 'portugal-cup-round-3')]
+200 category/soccer/holland/1: [('holland', 'eredivisie'), ('holland', 'knvb-beker-round-2'), ('holland', 'knvb-beker-round-1'), ('holland', 'super-cup'), ('holland', 'eerste-divisie-2023-2024'), ('holland', 'eerste-divisie'), ('holland', 'tweede-divisie'), ('holland', 'tweede-divisie-qualification')]
