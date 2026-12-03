@@ -1,47 +1,32 @@
-200 acao=None len=103747 ls_soccer_yday keys=['Ts', 'Stages']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261202/1?countryCode=RS&locale=en&MD=1
-200 acao=None len=75929 ls_soccer_today keys=['Ts', 'Stages']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/date/soccer/20261203/1?countryCode=RS&locale=en&MD=1
-picked 1793664 ('England', 'Premier League', 'england', 'premier-league', '25545', '65')
-serbia stages: []
-200 acao=None len=5745 ls_scoreboard keys=['Eid', 'Pids', 'Sids', 'Media', 'Tr1', 'Tr2', 'Trh1', 'Trh2', 'Tr1OR', 'Tr2OR', 'T1', 'T2', 'Venue', 'Eps']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793664?locale=en
-200 acao=None len=1748 ls_incidents keys=['Eid', 'Tr1', 'Tr2', 'Trh1', 'Trh2', 'Tr1OR', 'Tr2OR', 'Incs']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/incidents/soccer/1793664?locale=en
-200 acao=None len=2577 ls_statistics keys=['Eid', 'Stat', 'shotsMap', 'PStat']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/statistics/soccer/1793664?locale=en
-200 acao=None len=15875 ls_lineups keys=['Eid', 'Lu', 'Subs']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/lineups/soccer/1793664?locale=en
-404 acao=None len=53 ls_commentary keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/commentary/soccer/1793664?locale=en
-404 acao=None len=53 ls_h2h keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/h2h/soccer/1793664?locale=en
-200 acao=None len=655397 ls_stage keys=['Stages']
-   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/england/premier-league/1?locale=en&MD=1
-404 acao=None len=53 ls_comp keys=b'<html><body><h1>Resource not found</h1></body></html>'
-   https://prod-cdn-public-api.livescore.com/v1/api/app/competition/65/1?locale=en&MD=1
-410 acao=None len=0 ls_table keys=b''
-   https://prod-cdn-public-api.livescore.com/v1/api/app/leagueTable/soccer/25545?locale=en
-200 acao=* len=818374 espn_all keys=['leagues', 'events', 'provider']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20261202
-   events=74 leagues=[None]
-200 acao=* len=88736 espn_eng_1 keys=['leagues', 'events', 'provider']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202
-   events=8 leagues=['English Premier League']
-400 acao=* len=80 espn_srb_1 keys=b'\x1f\x8b\x08\x00\x00\x00\x00\x00\x00\xff\xaaVJ\xceOIU\xb2210\xd0Q\xcaM-.NL\x07\xf2\x94\xdc\x123sRS\x14J\xf2\x15\xd2SK\x14R\xcbR\xf3J\x8a\x15R\xf3R\n\xf23\xf3J\xf4\x94j\x01\x00\x00\x00\xff\xff\x03\x00\xa0,\x03\xe47\x00\x00\x00'
-   https://site.api.espn.com/apis/site/v2/sports/soccer/srb.1/scoreboard?dates=20261202
-200 acao=* len=1786 espn_uefa_champions keys=['leagues', 'events', 'provider']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261202
-   events=0 leagues=['UEFA Champions League']
-200 acao=* len=39475 espn_esp_1 keys=['leagues', 'events', 'provider']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202
-   events=2 leagues=['Spanish LALIGA']
-200 acao=* len=88736  keys=['leagues', 'events', 'provider']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202
-200 acao=* len=408787 espn_summary keys=['boxscore', 'format', 'gameInfo', 'lastFiveGames', 'leaders', 'broadcasts', 'pickcenter', 'odds', 'hasOdds', 'news', 'rosters', 'header', 'article', 'videos']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879222
-   summary keys=['boxscore', 'format', 'gameInfo', 'lastFiveGames', 'leaders', 'broadcasts', 'pickcenter', 'odds', 'hasOdds', 'news', 'rosters', 'header', 'article', 'videos', 'seasonseries', 'keyEvents', 'commentary', 'wallclockAvailable', 'meta', 'standings']
-200 acao=* len=68922 espn_standings keys=['uid', 'id', 'name', 'abbreviation', 'children', 'season', 'seasons']
-   https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings
-404 acao=* len=49 espn_srb_standings keys=['code', 'message']
-   https://site.api.espn.com/apis/site/v2/sports/soccer/srb.1/standings
+200 len=298784 t0 keys=['Nm', 'ID', 'tbd', 'Img', 'Abr', 'firstColor', 'secondColor', 'Pids', 'CoNm', 'CoId', 'HasVideo', 'NewsTag', 'national', 'HasSquad', 'TO', 'Feed']
+   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/details?locale=en&MD=1
+404 len=139 t1 keys=['title', 'status', 'detail', 'instance']
+   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/fixtures?locale=en&MD=1
+404 len=137 t2 keys=['title', 'status', 'detail', 'instance']
+   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/results?locale=en&MD=1
+404 len=53 t3 keys=b'<html><body><h1>Resource not found</h1></body></html>'
+   https://prod-cdn-public-api.livescore.com/v1/api/app/team/2773/details?locale=en&MD=1
+404 len=53 t4 keys=b'<html><body><h1>Resource not found</h1></body></html>'
+   https://prod-cdn-public-api.livescore.com/v1/api/app/team/2773/1?locale=en&MD=1
+404 len=125 t5 keys=['title', 'status', 'detail', 'instance']
+   https://prod-cdn-team-api.livescore.com/v1/api/app/team/2773/1?locale=en&MD=1
+404 len=158 t6 keys=['type', 'title', 'status', 'detail', 'instance']
+   https://prod-cdn-search-api.livescore.com/api/v2/search/soccer/arsenal?MD=1
+404 len=548 t7 keys=b'<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n'
+   https://prod-cdn-search-api.livescore.com/api/v1/search/soccer/arsenal?MD=1
+ERR len=52 t8 keys=b'<urlopen error [Errno -2] Name or service not known>'
+   https://search-api.livescore.com/api/v2/search/soccer/arsenal?MD=1
+404 len=53 t9 keys=b'<html><body><h1>Resource not found</h1></body></html>'
+   https://prod-cdn-public-api.livescore.com/v1/api/app/search/soccer/arsenal?locale=en&MD=1
+404 len=160 t10 keys=['type', 'title', 'status', 'detail', 'instance']
+   https://prod-cdn-search-api.livescore.com/api/v2/search/soccer/partizan?MD=1
+200 len=124437 t11 keys=['Stages']
+   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/serbia/super-liga/1?locale=en&MD=1
+410 len=0 t12 keys=b''
+   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/serbia/superliga/1?locale=en&MD=1
+200 len=322866 t13 keys=['Stages']
+   https://prod-cdn-public-api.livescore.com/v1/api/app/stage/soccer/champions-league/league-stage/1?locale=en&MD=1
+404 len=53 t14 keys=b'<html><body><h1>Resource not found</h1></body></html>'
+   https://prod-cdn-public-api.livescore.com/v1/api/app/categories/soccer/1?locale=en&MD=1
+200 len=16025 t15 keys=['Stages']
+   https://prod-cdn-public-api.livescore.com/v1/api/app/category/soccer/serbia/1?locale=en&MD=1
