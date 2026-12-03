@@ -373,7 +373,7 @@ class LiveScore(private val net: Net) {
         )),
         LeagueGroup("Ostale lige", listOf(
             LeagueRef("${Src.LS}:lg:soccer:holland:eredivisie", "Eredivisie", "Holandija", null),
-            LeagueRef("${Src.LS}:lg:soccer:portugal:liga-portugal", "Liga Portugal", "Portugal", null),
+            LeagueRef("${Src.LS}:lg:soccer:portugal:primeira-liga", "Liga Portugal", "Portugal", null),
             LeagueRef("${Src.LS}:lg:soccer:turkey:super-lig", "Süper Lig", "Turska", null),
             LeagueRef("${Src.LS}:lg:soccer:greece:super-league", "Super liga Grčke", "Grčka", null),
             LeagueRef("${Src.LS}:lg:soccer:scotland:scotland-premiership", "Premiership", "Škotska", null),
